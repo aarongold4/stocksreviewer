@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "ok": true,
   "blocked": false,
   "reasons": [],
@@ -21,6 +21,6 @@
     "bad_revenue": 0,
     "future_fy": 0,
     "held_unverified": 0,
-    "soft_flagged": 784
+    "soft_flagged": 783
   }
 }

@@ -818,6 +818,12 @@
     ]
   },
   {
+    "ticker": "SYM",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
     "ticker": "BHE",
     "flags": [
       "gross_profit=rev-cogs"
@@ -885,18 +891,6 @@
   },
   {
     "ticker": "QUAD",
-    "flags": [
-      "assets=liab+equity"
-    ]
-  },
-  {
-    "ticker": "FLNC",
-    "flags": [
-      "assets=liab+equity"
-    ]
-  },
-  {
-    "ticker": "SYM",
     "flags": [
       "assets=liab+equity"
     ]
@@ -4169,12 +4163,6 @@
     ]
   },
   {
-    "ticker": "LEXX",
-    "flags": [
-      "assets=liab+equity"
-    ]
-  },
-  {
     "ticker": "PXLW",
     "flags": [
       "assets=liab+equity"
@@ -4526,6 +4514,12 @@
   },
   {
     "ticker": "IBO",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
+    "ticker": "LEXX",
     "flags": [
       "assets=liab+equity"
     ]
