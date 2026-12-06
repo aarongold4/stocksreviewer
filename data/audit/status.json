@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "ok": true,
   "blocked": false,
   "reasons": [],
@@ -8,14 +8,16 @@
   ],
   "corrections": [],
   "metrics": {
-    "companies": 5639,
-    "priced": 5360,
+    "companies": 5640,
+    "priced": 5361,
     "price_coverage": 0.9505,
     "newest_price_as_of": "2026-12-04",
     "churn": {
-      "added": 0,
+      "added": 1,
       "dropped": 0,
-      "added_sample": [],
+      "added_sample": [
+        "NNE"
+      ],
       "dropped_sample": []
     },
     "bad_revenue": 0,
