@@ -2169,6 +2169,12 @@
     ]
   },
   {
+    "ticker": "JANL",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
     "ticker": "LTC",
     "flags": [
       "assets=liab+equity"
