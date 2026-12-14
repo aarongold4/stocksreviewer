@@ -253,6 +253,17 @@ def main():
     urls = ["/", "/screener/", "/compare/", "/about/", "/methodology/", "/data-sources/",
             "/disclaimer/", "/privacy/", "/terms/", "/contact/", "/disclosure/"]
 
+    # ---- editorial guides (templates/guides/<slug>.html) ----
+    GUIDES = [
+        ("how-to-read-a-cash-flow-statement", "How to Read a Cash-Flow Statement",
+         "The three sections, the indirect method, free cash flow, and why cash can differ from earnings."),
+    ]
+    render("guides_hub.html", "guides", guides=GUIDES)
+    urls.append("/guides/")
+    for gslug, _gt, _gb in GUIDES:
+        render(f"guides/{gslug}.html", f"guides/{gslug}")
+        urls.append(f"/guides/{gslug}/")
+
     # ---- programmatic "top" lists ----
     def has(k):
         return lambda r: r.get(k) is not None

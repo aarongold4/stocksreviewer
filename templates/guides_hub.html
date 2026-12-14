@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Guides — Reading Company Financials | StocksReviewer{% endblock %}
+{% block desc %}Plain-English guides to reading the financial statements and figures shown on StocksReviewer.{% endblock %}
+{% block body %}
+<section class="section"><div class="wrap narrow">
+<span class="kick">Guides</span>
+<h1 style="margin:8px 0 14px">Guides</h1>
+<p>Plain-English explainers for the figures on this site, checked against the accounting standards and SEC rules they come from.</p>
+<ul>
+{% for slug, title, blurb in guides %}
+<li style="margin-bottom:12px"><a href="/guides/{{ slug }}/"><strong>{{ title }}</strong></a><br><span class="muted">{{ blurb }}</span></li>
+{% endfor %}
+</ul>
+</div></section>
+{% endblock %}

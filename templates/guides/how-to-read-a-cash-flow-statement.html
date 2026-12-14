@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}How to Read a Cash-Flow Statement — StocksReviewer{% endblock %}
+{% block desc %}What the cash-flow statement shows, how to read its operating, investing and financing sections, the indirect method, free cash flow, and why cash can differ from earnings.{% endblock %}
+{% block body %}
+<section class="section"><div class="wrap narrow">
+<span class="kick">Guide</span>
+<h1 style="margin:8px 0 6px">How to Read a Cash-Flow Statement</h1>
+<p class="muted" style="margin:0 0 20px">By Nathan Blake · Updated December 2026 · Educational, not investment advice</p>
+
+<p>A company's income statement tells you whether it reported a profit. The cash-flow statement tells you what actually happened to its cash. Those are not the same thing, and the gap between them is where a lot of the useful information lives. This guide walks through what the statement contains, how to read each part, and why it belongs next to the income statement rather than behind it.</p>
+<p>Every US public company is required to include an audited statement of cash flows in its annual 10-K report — the requirement sits in the SEC's Regulation S-X and in the underlying accounting standard, FASB ASC 230 (the rules that used to be known as SFAS 95). So whatever company you are looking at, this statement is in the filing, and on StocksReviewer the cash-flow figures on each company page are extracted straight from that filing.</p>
+
+<h2>The three sections</h2>
+<p>ASC 230 splits every cash inflow and outflow into three buckets. Reading them in order tells you a short story about the business.</p>
+<p><strong>Operating activities</strong> are the cash effects of the transactions that go into net income — money collected from customers, less what is paid to suppliers and employees, plus interest and taxes. This is the engine. A healthy, established business should generate cash here year after year; a business that consistently burns cash in operations is living on something else.</p>
+<p><strong>Investing activities</strong> cover the purchase and sale of long-term productive assets and most investments — above all capital expenditures (buying property, plant and equipment), but also acquisitions and the buying and selling of securities. For a growing company this section is usually negative, because the company is spending to build capacity. Negative investing cash flow is not a warning sign on its own; it is often the opposite.</p>
+<p><strong>Financing activities</strong> cover dealings with the people who fund the company — issuing or repaying debt, issuing or buying back stock, and paying dividends. This section shows whether the company is raising outside money or returning it. (One classification quirk worth knowing: under US rules, dividends a company pays are financing, while interest and dividends it receives are counted in operating.)</p>
+
+<h2>The indirect method, and why net income is at the top</h2>
+<p>US accounting rules permit two ways to present operating cash flow: the direct method and the indirect method. The standard actually encourages the direct method, yet nearly every US issuer uses the indirect one. So in practice the operating section you will see starts with net income and then adjusts it back to cash.</p>
+<p>The first adjustments are non-cash expenses — most prominently depreciation and amortization, which reduced reported profit but moved no cash, so they are added back. After that come changes in working capital: a rise in receivables means sales were booked but not yet collected (a subtraction), while a rise in payables means bills were booked but not yet paid (an addition). Walking down these lines shows you exactly why the company's cash result differs from its profit.</p>
+
+<h2>Free cash flow</h2>
+<p>You will see "free cash flow" quoted everywhere, but it is not a line in the statement and not a figure defined by US accounting rules — it is a non-GAAP measure. The most common definition, and the one StocksReviewer uses, is operating cash flow minus capital expenditures. The idea is to capture the cash a business produces after the spending needed to maintain and grow its asset base.</p>
+<p>Treat it as a useful summary, not a precise one. The SEC itself cautions that free cash flow has no uniform definition and should not be described as the cash a company is free to spend as it likes, because mandatory debt repayments and other obligations still come out of it. How the site computes this and every other derived figure is spelled out on the <a href="/methodology/">methodology page</a>.</p>
+
+<h2>Why cash can diverge from earnings</h2>
+<p>Because net income is built on accruals and includes non-cash items, a company can report a positive profit while operating cash flow is negative — or post an accounting loss while generating plenty of cash. Neither case is automatically good or bad, but a persistent, widening gap between reported earnings and operating cash is worth understanding before you rely on the profit figure. That is the whole reason the cash-flow statement exists as a separate report: it is a cross-check on the income statement, not a restatement of it.</p>
+<p>One technical note for tying the numbers together: the statement reconciles the change over the year in the combined total of cash, cash equivalents and restricted cash, so its bottom line should match the movement in those balances on the balance sheet.</p>
+
+<h2>Reading it on StocksReviewer</h2>
+<p>Every company page here carries the cash-flow lines — operating cash flow, capital expenditure and free cash flow — alongside a multi-year chart, extracted from the company's SEC filing and dated, with a link to the original EDGAR record so you can check any figure against the source. To see the businesses that turn the most revenue into cash, the <a href="/lists/highest-free-cash-flow/">highest free cash flow</a> and <a href="/lists/best-fcf-margin/">best free-cash-flow margin</a> lists are ranked straight from the data, and the <a href="/screener/">screener</a> lets you filter on these figures yourself.</p>
+
+<p class="muted" style="font-size:14px;margin-top:28px">Figures on StocksReviewer are extracted from public SEC EDGAR filings and presented for informational purposes only. Always verify any number against the original filing before relying on it. This guide is educational and is not investment advice.</p>
+
+<h2>Sources</h2>
+<ul style="font-size:14px">
+<li>FASB Accounting Standards Codification Topic 230, <em>Statement of Cash Flows</em> (sections, classification, direct and indirect methods)</li>
+<li>FASB ASU 2016-18, <em>Restricted Cash</em></li>
+<li>SEC, Regulation S-X Rule 3-02 (17 CFR 210.3-02)</li>
+<li><a href="https://www.sec.gov/news/statement/munter-statement-cash-flows-120423" rel="noopener">SEC Office of the Chief Accountant, statement on the statement of cash flows</a></li>
+<li><a href="https://www.sec.gov/divisions/corpfin/guidance/nongaapinterp.htm" rel="noopener">SEC, Non-GAAP Financial Measures Compliance &amp; Disclosure Interpretations (Q102.07)</a></li>
+</ul>
+</div></section>
+{% endblock %}
