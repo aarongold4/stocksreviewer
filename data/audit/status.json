@@ -9,8 +9,8 @@
   "corrections": [],
   "metrics": {
     "companies": 5640,
-    "priced": 5362,
-    "price_coverage": 0.9507,
+    "priced": 5363,
+    "price_coverage": 0.9509,
     "newest_price_as_of": "2026-12-17",
     "churn": {
       "added": 0,
