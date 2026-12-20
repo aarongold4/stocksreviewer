@@ -534,6 +534,18 @@
     ]
   },
   {
+    "ticker": "HEI",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
+    "ticker": "HEI-A",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
     "ticker": "LINE",
     "flags": [
       "assets=liab+equity"
@@ -585,18 +597,6 @@
   },
   {
     "ticker": "RBA",
-    "flags": [
-      "assets=liab+equity"
-    ]
-  },
-  {
-    "ticker": "HEI",
-    "flags": [
-      "assets=liab+equity"
-    ]
-  },
-  {
-    "ticker": "HEI-A",
     "flags": [
       "assets=liab+equity"
     ]
@@ -1173,12 +1173,6 @@
   },
   {
     "ticker": "VNOM",
-    "flags": [
-      "assets=liab+equity"
-    ]
-  },
-  {
-    "ticker": "AVO",
     "flags": [
       "assets=liab+equity"
     ]
@@ -2247,6 +2241,12 @@
     ]
   },
   {
+    "ticker": "BDL",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
     "ticker": "IIIV",
     "flags": [
       "assets=liab+equity"
@@ -2278,12 +2278,6 @@
   },
   {
     "ticker": "LUNR",
-    "flags": [
-      "assets=liab+equity"
-    ]
-  },
-  {
-    "ticker": "BDL",
     "flags": [
       "assets=liab+equity"
     ]
@@ -2433,18 +2427,6 @@
     ]
   },
   {
-    "ticker": "FCEL",
-    "flags": [
-      "assets=liab+equity"
-    ]
-  },
-  {
-    "ticker": "FCELB",
-    "flags": [
-      "assets=liab+equity"
-    ]
-  },
-  {
     "ticker": "STRW",
     "flags": [
       "assets=liab+equity"
@@ -2452,6 +2434,18 @@
   },
   {
     "ticker": "CLPR",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
+    "ticker": "FCEL",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
+    "ticker": "FCELB",
     "flags": [
       "assets=liab+equity"
     ]
@@ -3982,13 +3976,13 @@
     ]
   },
   {
-    "ticker": "VS",
+    "ticker": "BNBX",
     "flags": [
       "assets=liab+equity"
     ]
   },
   {
-    "ticker": "BNBX",
+    "ticker": "VS",
     "flags": [
       "assets=liab+equity"
     ]
@@ -4013,6 +4007,12 @@
   },
   {
     "ticker": "SNTL",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
+    "ticker": "ATHR",
     "flags": [
       "assets=liab+equity"
     ]
