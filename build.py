@@ -257,6 +257,8 @@ def main():
     GUIDES = [
         ("how-to-read-a-cash-flow-statement", "How to Read a Cash-Flow Statement",
          "The three sections, the indirect method, free cash flow, and why cash can differ from earnings."),
+        ("how-to-read-an-income-statement", "How to Read an Income Statement",
+         "Revenue down to net income, the three margins, earnings per share, and GAAP versus adjusted numbers."),
     ]
     render("guides_hub.html", "guides", guides=GUIDES)
     urls.append("/guides/")
