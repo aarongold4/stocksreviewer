@@ -1941,6 +1941,12 @@
     ]
   },
   {
+    "ticker": "GSHD",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
     "ticker": "FLYX",
     "flags": [
       "assets=liab+equity"
@@ -1948,12 +1954,6 @@
   },
   {
     "ticker": "FLYX-WT",
-    "flags": [
-      "assets=liab+equity"
-    ]
-  },
-  {
-    "ticker": "GSHD",
     "flags": [
       "assets=liab+equity"
     ]
@@ -3602,6 +3602,12 @@
     ]
   },
   {
+    "ticker": "CTXR",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
     "ticker": "ISCO",
     "flags": [
       "assets=liab+equity"
@@ -3785,6 +3791,18 @@
   },
   {
     "ticker": "GPOX",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
+    "ticker": "MOBX",
+    "flags": [
+      "assets=liab+equity"
+    ]
+  },
+  {
+    "ticker": "MOBXW",
     "flags": [
       "assets=liab+equity"
     ]
