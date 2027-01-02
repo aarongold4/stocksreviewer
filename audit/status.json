@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "ok": true,
+  "blocked": false,
+  "reasons": [],
+  "warnings": [
+    "6 companies with out-of-band net margin (shown, not blocked)"
+  ],
+  "corrections": [],
+  "metrics": {
+    "companies": 5641,
+    "priced": 5365,
+    "price_coverage": 0.9511,
+    "newest_price_as_of": "2026-12-31",
+    "churn": {
+      "added": 0,
+      "dropped": 0,
+      "added_sample": [],
+      "dropped_sample": []
+    },
+    "bad_revenue": 0,
+    "future_fy": 0,
+    "held_unverified": 0,
+    "soft_flagged": 787
+  }
+}
